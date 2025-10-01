@@ -1,0 +1,651 @@
+body{
+    padding:0;
+    margin:0;
+    background-color: #000;
+    font-family: "Montserrat", sans-serif;
+}
+
+.main_box{
+    display:flex;
+    flex-wrap:wrap;
+    flex-direction: row;
+    height:100vh;
+    overflow:hidden;
+}
+
+.home{
+    position: sticky;
+    top:0;
+    height:64px;
+    width:100%;
+    background-color: black;
+}
+
+.sidebar{
+    height:100vh;
+    width:300px;
+    background-color: #121212;
+    
+}
+
+.main_content{
+    background-color: #121212;
+    border-top-right-radius: 1rem;
+    border-top-left-radius: 1rem;
+    margin:0 0.25rem 0 0.25rem;
+    height:630px;
+    overflow: scroll;
+    flex:1;
+}
+
+.album{
+    width:300px;
+    height:625px;
+    background-color: #121212;
+    overflow:scroll;
+}
+
+.controller{
+    position:fixed;
+    background-color: #000;
+    bottom:0;
+    height: 72px;
+    width:100%;
+}
+
+/* home */
+.home{
+    display:flex;
+    justify-content: space-between;
+}
+
+.home_left{
+    display:flex;
+    padding:1rem;
+}
+
+.home_left i{
+    color:white;
+    font-size:2rem;
+}
+
+.bar{
+    padding-left:2.5rem;
+}
+.bar i{
+    padding-top:3px;
+    font-size:24px;
+}
+
+.search{
+    
+    opacity: 0.5;
+    padding-left:3rem;
+}
+
+.search:hover{
+    opacity: 1;
+}
+.search i{
+    padding-top:7px;
+    font-size:21px;
+}
+
+textarea{
+    position:absolute;
+    top:15px;
+    left:190px;
+    resize: none;
+    width:400px;
+    border-color: #000;
+    background-color: #121212;
+    border-radius: 1rem;
+    z-index: 10;
+}
+
+textarea:hover{
+    box-shadow: 0 0 5px #fff;
+}
+/* //// */
+.home_right{
+    display: flex;
+    align-items: center;
+    padding:1rem;
+}
+
+.home_right i{
+    color:white;
+    font-size:1rem;
+    opacity: 0.5;
+    padding-left: 1rem;
+}
+
+.home_right i:hover{
+    opacity: 1;
+}
+
+.home_right button{
+    height: 2.5rem;
+    width:145px;
+    border-radius: 3rem;
+    font-weight:700;
+}
+
+.home_right button:hover{
+    transform: scale(1.1);
+}
+
+.home_right a{
+    color:white;
+    text-decoration: none;
+    padding-left:0.5rem;
+    opacity: 0.5;
+}
+
+.home_right i:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+/* sidebar */
+.sidebar{
+    border-radius: 1rem;
+    margin:0 0.25rem 0 0.5rem;
+}
+
+.library{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top:1rem;
+}
+
+.library a{
+    font-size:1rem;
+    font-weight: 700;
+    padding-left:0.75rem;
+    text-decoration: none;
+}
+
+.library2 i{
+    padding-right:1rem;
+    height:1rem;
+}
+
+.lib_icons{
+    padding-left:0.75rem;
+    padding-top:1rem;
+}
+
+.lib_icons .btn{
+    height:2rem;
+    width:72px;
+    font-size:14px;
+    font-weight: 600;
+    border-radius: 30px;
+    border:1px solid #121212;
+}
+
+.lib_icons .playlist{
+    width:85px;
+}
+
+.lib_icons button{
+    color:white;
+    background-color: rgba(211, 211, 211, 0.226);
+}
+
+.lib3{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    padding:1rem;
+    font-size:14px;
+    opacity: 0.5;
+}
+
+.lib3 .recent_icons{
+    color:white;
+}
+
+.lib3 .recent_icons:hover{
+    transform: scale(1.1);
+}
+
+.lib3 .mglass i:hover{
+    transform: scale(1.1);
+}
+
+.recent_icons{
+    display:flex;
+    align-items:center;
+}
+
+.recent_icons i{
+    padding-left:1rem;
+}
+
+/* sidebar_card */
+
+.sidebar_top{
+    position:sticky;
+}
+
+.sidebar_bottom{
+    height:465px;
+    overflow:auto;
+}
+.sidebar_card{
+    display:flex;
+    align-items: center;
+    width:290px;
+    height:64px;
+    background-color: #121212;
+    padding-left:0.2rem;
+    margin-left: 0.5rem;
+    border-radius: 0.5rem;
+    overflow: auto;
+}
+
+.sidebar_card img{
+    height:50px;
+    border-radius: 2rem;
+    margin-top:0.2rem;
+}
+
+.sidebar_card .text{
+    display: flex;
+    flex-direction: column;
+    height:64px;
+    padding-left:1rem;
+    font-size: 14px;
+    color:white;
+}
+
+.text a{
+    padding-top:0.5rem;
+    color:white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.text .eminem{
+    font-size:1rem;
+}
+
+.sidebar_card:hover{
+     background-color: rgba(211, 211, 211, 0.226);
+}
+
+
+/* main_content header2 */
+
+.main_content .header2{
+    position: sticky;
+    top:0;
+    height:64px;
+    background-color: #121212;
+    display:flex;
+    align-items:center;
+}
+
+.header2 button{
+    margin-right:0.5rem;
+    padding:4px 12px;
+    font-weight: 700;
+    border-radius: 1rem;
+    border: 0 ;
+    height:32px;
+}
+
+.header2 .all{
+    background-color: white;
+    color:black;
+}
+
+.header2 .music{
+    background-color: rgba(255,255,255,0.5);
+    color:white;
+}
+
+/* main_content album card */
+.main_content{
+    padding:0 40px;
+}
+
+.ac1{
+    width:265px;
+    height:3rem;
+    background-color: rgba(211, 211, 211, 0.1);
+    border-radius: 0.5rem;
+    display:flex;
+    align-items: center;
+    margin-right:0.25rem;
+    margin-bottom: 10px;
+}
+.ac1 a{
+    color:white;
+    font-size:1rem;
+    text-decoration: none;
+    font-weight: 700;
+    margin-left:0.5rem;
+}
+
+.ac1 img{
+    height:100%;
+    border-top-left-radius: 0.5rem;
+    border-bottom-left-radius: 0.5rem;
+}
+
+.album_list{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* main_content more album */
+.more_album_header{
+    height:64px;
+    background-color: #121212;
+}
+
+.uself{
+    font-size:14px;
+    color:rgba(255,255,255,0.5);
+}
+
+.more_album .user{
+    font-size:2rem;
+    color:white;
+    text-decoration: none;
+    font-weight:700;
+}
+
+.more_album .showall{
+    margin-left:550px;
+    color:rgba(255,255,255,0.5);
+    text-decoration: none;
+}
+
+/* fav artist */
+.fav_artist{
+    /* overflow:scroll; */
+    display:flex;
+    justify-content: space-around;
+    width:100%;
+    height:230px;
+    /* background-color: white; */
+}
+.fav_artist .fa_card img{
+    width:100%;
+    height:75%;
+    border-radius: 0.5rem;
+    padding-top: 0.25rem;
+}
+.fa_card{
+    height:230px;
+    width:180px;
+    background-color: #121212;
+    border-radius: 0.5rem;
+    padding:0 0.25rem;
+}
+
+.fa_card:hover{
+    background-color: rgba(255,255,255,0.1);
+}
+
+.fa_card .fa_card_art{
+    margin:0;
+}
+
+.fa_card a{
+    color:white;
+    text-decoration: none;
+    font-size:1rem;
+    font-weight: 700;
+}
+
+.fa_card p{
+    color:rgba(255,255,255,0.5);
+}
+
+/* fav_artist2 */
+
+.fa_artist2{
+    padding-top:1rem;
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.fa_artist2 .fav_name{
+    font-size:2rem;
+    color:white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.fa_artist2 .fav_artist_showall{
+    color:rgba(255,255,255,0.5);
+    text-decoration: none;
+}
+
+.card_hello{
+    height: 231px;
+    width:177px;
+    border-radius:1rem;
+    background-color: #121212;
+    margin:1rem 0 2rem 0;
+}
+.card_hello:hover{
+    background-color: rgba(255,255,255,0.1);
+}
+
+.card_hello a{
+    color:white;
+    font-size:1rem;
+    font-weight:700;
+    text-decoration: none;
+    padding-left:0.5rem;
+    padding-top:0;
+
+}
+
+.card_hello p{
+    color:rgba(255,255,255,0.5);
+    padding-left:0.5rem;
+}
+
+.card_hello img{
+    width:140px;
+    height:140px;
+    padding:0.5rem 1rem;
+    border-radius: 50%;
+
+}
+
+.fa_artist2_list{
+    display:flex;
+    justify-content: space-evenly;
+}
+
+/* album-album_header */
+.album{
+    border-radius:1rem;
+    margin-right:0.5rem;
+    
+}
+.empty_div{
+    padding:1rem;
+}
+
+.album_header{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.album_header a{
+    font-size:1rem;
+    color:white;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.flex_header i{
+    color:rgba(255,255,255,0.5);
+    font-size:1rem;
+    padding-left:1rem;
+}
+
+.empty_div .cover_pic img{
+    height:248px;
+    width:248px;
+    padding:1rem;
+    margin-right:1rem;
+    border-radius: 2rem;
+}
+
+.empty_div .artist_name .a1{
+    color:white;
+    text-decoration: none;
+    font-size:1.5rem;
+}
+
+.empty_div .artist_name .a2{
+    color:rgba(255,255,255,0.5);
+    text-decoration: none;
+    font-size:1rem;
+}
+
+.artist_details{
+    width:100%;
+    height:300px;
+    background-color: #121212;
+    margin-top:1rem;
+    
+}
+
+.artist_details img{
+    width:100%;
+    height:165px;
+    border-top-left-radius:1rem;
+    border-top-right-radius:1rem;
+}
+
+.artist_details a{
+    color:white;
+    font-weight:700;
+    font-size:1rem;
+    text-decoration: none;
+}
+
+.artist_details button{
+    height:32px;
+    width:93px;
+    font-size:1rem;
+    color:white;
+    font-weight:700;
+    border-radius:3rem;
+    border:1px solid black;
+    background-color: rgba(255,255,255,0.5);
+}
+
+/* controller */
+.controller{
+    display:flex;
+    flex-direction: row;
+}
+
+.c_left{
+    width:25%;
+    padding:0.25rem;
+    align-items: center;
+}
+.c_left img{
+    height:54px;
+    width:54px;
+    padding-top:0.25rem;
+    padding-left:1rem;
+}
+.c_left a{
+    position:absolute;
+    top:1rem;
+    left:5rem;
+    color:white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+.c_left .artist_name{
+    top:2.5rem;
+    color:rgba(255,255,255,0.5);
+    font-size:0.75rem;
+}
+
+.c_left i{
+    color:white;
+    position: absolute;
+    top:2.25rem;
+    left:18rem;
+}
+
+.c_middle{
+    width:50%;
+    background-color: #000;
+}
+
+.c_right{
+    width:25%;
+}
+
+/* c middle */
+
+.controller .c_middle{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.controller .c_middle img{
+    height:1rem;
+}
+
+
+
+.cm1 img.all{
+    padding:0.25rem 1.5rem;
+
+}
+
+.cm1 img.pause{
+    height:2rem;
+}
+.cm2{
+    padding:0;
+}
+.cm2 .range{
+    width:300px;
+    
+}
+
+.c_right{
+    background-color: #000;
+    padding:1rem;
+}
+
+.c_right .cr_container img{
+    position:relative;
+    top:0.5rem;
+    height:16px;
+    padding-right:1rem;
+
+}
+
+.c_right .cr_container img.height{
+    position: relative;
+    top:0;
+}
+
+.c_right .cr_container img.resize{
+    height:2rem;
+}
